@@ -2,7 +2,7 @@
 The Splatnet 2 API is a Nintendo Hosted API that is accessed normally by requesting a game web token in the Nintendo Account API. Requests to this API require a cookie, which is passed through the header "Cookie", in the format "iksm_token={cookie}".
 
 ## Endpoints
-* [Home (/)](https://github.com/msruback/MoNet2/wiki/Splatnet-2-API-Home-Endpoint)
+* [Home (/)](https://github.com/msruback/MoNet2/wiki/Home-Endpoint)
 * Nickname and Icon (/nickname_and_icon)
 * Timeline (/api/timeline)  
 * Results (/api/results)  
