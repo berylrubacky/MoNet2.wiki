@@ -19,8 +19,7 @@ The response consists of a JSON object with eight fields. These are
 * stats
 * udemae
 
-### unique_id <a name="id"></a>
----
+## unique_id <a name="id"></a>
 ###### [Back to Top](#top)
 
 This field contains the user's unique id, which is commonly passed as a header.
@@ -45,9 +44,8 @@ This field is a JSON object that contains two fields
 
 About a day before a new weapon is released, until about a day after, they will appear in availabilities with their release times.
 
-
-### challenge <a name="challenge"></a>
 ---
+## challenge <a name="challenge"></a>
 ###### [Back to Top](#top)
 Sample 
 ```json
@@ -81,8 +79,9 @@ The challenge object contains four fields,
 * image: the end of the url where the image for the challenge is hosted.
 * key: a constant name that is not dependable on language.
 
-## coop <a name="coop"></a>
 ---
+
+## coop <a name="coop"></a>
 ###### [Back to Top](#top)
 ```json
 "coop":{
@@ -134,3 +133,5 @@ The challenge object contains four fields,
        }
 }
 ```
+
+---
