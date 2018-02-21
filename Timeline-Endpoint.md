@@ -13,7 +13,7 @@ The response consists of a JSON object with eight fields. These are
 * [unique_id](#id)
 * [weapon_availability](#weapon)
 * [challenge](#challenge)
-* coop
+* [coop](#coop)
 * onlineshop
 * schedule
 * stats
@@ -109,7 +109,7 @@ The challenge object contains four fields,
                  "weapons":[
                         {
                          "id":"200",
-                         "name":Luna Blaster",
+                         "name":"Luna Blaster",
                          "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
                          "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
                          "sub":{
