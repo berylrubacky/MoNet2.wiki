@@ -124,6 +124,7 @@ The challenge object contains four fields,
                                "image_a":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
                                "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
                          }
+                       }
                  ]
 "
        }
