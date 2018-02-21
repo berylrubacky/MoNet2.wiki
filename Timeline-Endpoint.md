@@ -79,3 +79,53 @@ The challenge object contains four fields,
 * key: a constant name that is not dependable on language.
 
 ## coop <a name="coop"></a>
+
+```json
+"coop":{
+       "importance": 0.7,
+       "reward_gear":{
+                 "available_time": 1517443200,
+                 "gear":{
+                       "id":"21002",
+                       "kind":"head",
+                       "name":"Welding Mask",
+                       "rarity":2,
+                       "thumbnail":"/images/head/9b23264d0019935aaeccc832ef4ef747757e8836.png",
+                       "image":"/images/head/680bf0003a876a5a2be4bc7108d7fb5dfd5c8789.png",
+                       "brand":{
+                              "id":"97",
+                              "name":"Grizzco",
+                              "image":"/images/brand/ec85f17c315e0a1ea4dee55041fd30a88d6aba93.png"
+                       }
+                  }
+       },
+       "schedule":{
+                 "start_time":1519171200,
+                 "end_time":1519279200,
+                 "stage":{
+                        "name":"Marooner's Bay",
+                        "/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
+                 },
+                 "weapons":[
+                        {
+                         "id":"200",
+                         "name":Luna Blaster",
+                         "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
+                         "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
+                         "sub":{
+                               "id":"0",
+                               "name":"Splat Bomb",
+                               "image_a":"/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
+                               "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
+                         },
+                         "special":{
+                               "id":"11",
+                               "name":"Baller",
+                               "image_a":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
+                               "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
+                         }
+                 ]
+"
+       }
+}
+```
