@@ -52,18 +52,8 @@ Sample
 "challenge":{
        "importance": 0.1,
        "paint_points":927577,
-       "next_challenge":{
-                 "paint_points": 1031000,
-                 "name":"Central Park",
-                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
-                 "key":"central_park"
-       },
-       "last_archived_challenge":{
-                 "paint_points":611000,
-                 "name":"Monaco",
-                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
-                 "key":"principality_of_monaco"
-       }
+       "next_challenge":{},
+       "last_archived_challenge":{}
 }
 ```
 
@@ -72,6 +62,17 @@ This field is a JSON object that contains four fields
 * paint_points: the amount of ink the player has inked.
 * next_challenge: this field is a challenge object that contains the challenge that is currently being worked toward.
 * last_archived_challenge: this field is a challenge object that contains the last challenge completed.
+
+### Challenge Object
+Sample 
+```json
+       "last_archived_challenge":{
+                 "paint_points":611000,
+                 "name":"Monaco",
+                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
+                 "key":"principality_of_monaco"
+       }
+```
 
 The challenge object contains four fields,
 * paint_points: the amount of ink the player has to ink to achieve the challenge.
