@@ -46,4 +46,36 @@ About a day before a new weapon is released, until about a day after, they will 
 
 ### challenge <a name="challenge"></a>
 
-This field is a JSON object that contains two fields
+Sample 
+```json
+"challenge":{
+       "importance": 0.1,
+       "paint_points":927577,
+       "next_challenge":{
+                 "paint_points": 1031000,
+                 "name":"Central Park",
+                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
+                 "key":"central_park"
+       },
+       "last_archived_challenge":{
+                 "paint_points":611000,
+                 "name":"Monaco",
+                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
+                 "key":"principality_of_monaco"
+       }
+}
+```
+
+This field is a JSON object that contains four fields
+* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* paint_points: the amount of ink the player has inked.
+* next_challenge: this field is a challenge object that contains the challenge that is currently being worked toward.
+* last_archived_challenge: this field is a challenge object that contains the last challenge completed.
+
+The challenge object contains four fields,
+* paint_points: the amount of ink the player has to ink to achieve the challenge.
+* name: the name of the challenge in the user's language.
+* image: the end of the url where the image for the challenge is hosted.
+* key: a constant name that is not dependable on language.
+
+## coop <a name="coop"></a>
