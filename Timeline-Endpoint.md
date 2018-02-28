@@ -38,6 +38,13 @@ Sample
 This field is a JSON object that contains two fields
 * importance: a number between 0 and 1 to determine the position the data appears in the official app, is -1 if irrelevant.
 
+```json
+{
+    "release_time": 1519437600,
+    "weapon":{}
+}
+```
+
 * availabilities: a JSON array that will contain JSON objects with these two fields  
   * release_time: an epoch time(in seconds) when the weapon will be released
   * weapon: a standard weapon object
