@@ -4,7 +4,7 @@ The Splatnet 2 API is a Nintendo Hosted API that is accessed normally by request
 ## Endpoints
 * [Home (/)](https://github.com/msruback/MoNet2/wiki/Home-Endpoint)
 * Nickname and Icon (/nickname_and_icon)
-* Timeline (/api/timeline)  
+* [Timeline (/api/timeline)] (https://github.com/msruback/MoNet2/wiki/Timeline-Endpoint)
 * Results (/api/results)  
   * Specific Result (/api/results/{id})
 * Records (/api/records)
