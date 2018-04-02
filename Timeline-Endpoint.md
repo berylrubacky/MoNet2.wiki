@@ -94,6 +94,18 @@ The challenge object contains four fields,
 ```json
 "coop":{
        "importance": 0.7,
+       "reward_gear":{},
+       "schedule":{}
+}
+```
+
+This field is an object with three fields,
+* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* reward gear: an object that describes the current month's reward gear.
+* schedule: The current or upcoming Salmon Run Shift.
+
+### Reward Gear
+```json
        "reward_gear":{
                  "available_time": 1517443200,
                  "gear":{
@@ -109,13 +121,21 @@ The challenge object contains four fields,
                               "image":"/images/brand/ec85f17c315e0a1ea4dee55041fd30a88d6aba93.png"
                        }
                   }
-       },
+       }
+```
+The reward gear object is quite simple, consisting of two fields,
+* available_time: epoch time of when the gear becomes available.
+* gear: a gear object that contains the reward gear.
+
+
+### Schedule Object
+```json
        "schedule":{
                  "start_time":1519171200,
                  "end_time":1519279200,
                  "stage":{
                         "name":"Marooner's Bay",
-                        "/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
+                        "image":"/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
                  },
                  "weapons":[
                         {
@@ -137,9 +157,14 @@ The challenge object contains four fields,
                          }
                        }
                  ]
-"
        }
-}
+
 ```
+
+The schedule object consists of five fields,
+* start_time: the epoch time of when current/upcoming salmon run shift started/will start.
+* end_time: the epoch time of when the current/upcoming salmon run shift will end.
+* stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard Stage Object
+* weapons: a list of standard weapon objects containing the weapons that will be available in the next shift
 
 ---
