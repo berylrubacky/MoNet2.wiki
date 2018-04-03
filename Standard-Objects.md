@@ -122,4 +122,4 @@ Weapon ids can be used to determine what "classification" a weapon is.
 | Dualies    |    5000   |    5999    |
 | Brellas    |    6000   |    6999    |
 
-/* Blasters are considered Shooters in the Splatnet API
+\* Blasters are considered Shooters in the Splatnet API
