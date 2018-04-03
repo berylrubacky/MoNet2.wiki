@@ -53,7 +53,7 @@ The gear object describes a piece of gear, be it something a player was wearing 
 
 ## Skill <a name="#skill"></a>
 ###### [Back to Top](#top)
-## Special <a name="#special></a>
+## Special <a name="#special"></a>
 ###### [Back to Top](#top)
 ```json
 "special":{
