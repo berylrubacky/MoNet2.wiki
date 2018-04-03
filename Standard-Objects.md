@@ -62,3 +62,30 @@ The gear object describes a piece of gear, be it something a player was wearing 
        "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
 }
 ```
+The Special object describes a Special Weapon that is generally contained in a Weapon Object. This object contains 4 fields,
+* id: The unique id of the special.
+* name: The name of the special in the requested language.
+* image_a: The location of an image of the special with a pink ink color.
+* image_b: The location of an image of the special with a green ink color.
+
+## Splatfest <a name="splatfest"></a>
+
+## Stage <a name="stage"></a>
+
+## Sub <a name="sub"></a>
+
+```json
+"sub":{
+       "id":"0",
+       "name":"Splat Bomb",
+       "image_a":"/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
+       "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
+}
+```
+The Sub object describes a Sub Weapon, and is generally contained inside of a Weapon object. This object contains 4 fields,
+* id: A unique id for the sub weapon.
+* name: The name of the sub weapon in the requested language.
+* image_a: The location of an image of the sub weapon with pink ink colors.
+* image_b: The location of an image of the sub weapon with green ink colors.
+
+## Weapon <a name="weapon"></a>
