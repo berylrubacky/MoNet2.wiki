@@ -3,12 +3,12 @@ Some Objects in the Splatnet API keep the same format to describe the same thing
 ## Objects
 * [Brand](#brand)
 * [Gear](#gear)
-* Skill
-* Special
-* Splatfest
-* Stage
-* Sub
-* Weapon
+* [Skill](#skill)
+* [Special](#special)
+* [Splatfest](#splatfest)
+* [Stage](#stage)
+* [Sub](#sub)
+* [Weapon](#weapon)
 
 ## Brand <a name="brand"></a>
 
@@ -41,7 +41,7 @@ The brand object is usually contained in a Standard [Gear](#gear) object. It des
        "brand":{}
 }
 ```
-The gear object contains seven fields,
+The gear object describes a piece of gear, be it something a player was wearing in a battle, or something for sale in Annie's shop. This object contains seven fields,
 * id : A unique(amongst it's kind) id for the gear.
 * kind : What type of gear it is ("head","clothes","shoes").
 * name : The name of the gear in the language requested.
@@ -49,3 +49,16 @@ The gear object contains seven fields,
 * thumbnail : the location of a thumbnail of the gear.
 * image : the location of the image of the gear.
 * brand : A standard [brand](#brand) object that contains the gear's brand. 
+
+## Skill <a name="#skill"></a>
+
+## Special <a name="#special></a>
+
+```json
+"special":{
+       "id":"11",
+       "name":"Baller",
+       "image_a":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
+       "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
+}
+```
