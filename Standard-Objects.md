@@ -102,9 +102,19 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
 }
 ```
 The Weapon Object describes a weapon. It consists of six fields,
-* id: The unique id of the weapon.
+* id: The unique id of the weapon. Note: Weapon ids can be used to determine the "classification" of a weapon.
 * name: The name of the weapon in the requested language.
 * image: The location of an image of the weapon.
 * thumbnail: The location of a thumbnail of the weapon.
 * sub: a [standard sub object](#sub) describing the weapon's sub weapon.
 * special: a [standard special object](#special) describing the weapon's special weapon.
+
+### Weapon Id Ranges
+Weapon ids can be used to determine what "classification" a weapon is.
+* Shooters: 0 <= id < 1000
+* Brushes: 1000 <= id < 2000
+* Chargers: 2000 <= id < 3000
+* Sloshers: 3000 <= id < 4000
+* Splatlings: 4000 <= id < 5000
+* Dualies: 5000 <= id < 6000
+* Brellas: 6000 <= id < 7000
