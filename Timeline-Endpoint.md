@@ -45,9 +45,9 @@ This field is a JSON object that contains two fields
 }
 ```
 
-* availabilities: a JSON array that will contain JSON objects with these two fields  
-  * release_time: an epoch time(in seconds) when the weapon will be released
-  * weapon: a standard weapon object
+* availabilities: A JSON array that will contain JSON objects with these two fields  
+  * release_time: An epoch time(in seconds) when the weapon will be released
+  * weapon: A [standard weapon object](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon)
 
 About a day before a new weapon is released, until about a day after, they will appear in availabilities with their release times.
 
