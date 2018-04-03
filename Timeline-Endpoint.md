@@ -24,7 +24,7 @@ The response consists of a JSON object with eight fields. These are
 
 This field contains the user's unique id, which is commonly passed as a header.
 
-### weapon_availability <a name="weapon"></a>
+## weapon_availability <a name="weapon"></a>
 
 Sample 
 ```json
@@ -51,7 +51,6 @@ This field is a JSON object that contains two fields
 
 About a day before a new weapon is released, until about a day after, they will appear in availabilities with their release times.
 
----
 ## challenge <a name="challenge"></a>
 ###### [Back to Top](#top)
 Sample 
@@ -87,7 +86,6 @@ The challenge object contains four fields,
 * image: the end of the url where the image for the challenge is hosted.
 * key: a constant name that is not dependable on language.
 
----
 
 ## coop <a name="coop"></a>
 ###### [Back to Top](#top)
@@ -155,4 +153,3 @@ The schedule object consists of five fields,
 * stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard Stage Object
 * weapons: a list of [standard weapon objects](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon) containing the weapons that will be available in the next shift
 
----
