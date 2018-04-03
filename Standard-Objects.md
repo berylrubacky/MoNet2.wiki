@@ -41,3 +41,11 @@ The brand object is usually contained in a Standard [Gear](#gear) object. It des
        "brand":{}
 }
 ```
+The gear object contains seven fields,
+* id : A unique(amongst it's kind) id for the gear.
+* kind : What type of gear it is ("head","clothes","shoes").
+* name : The name of the gear in the language requested.
+* rarity : The number of stars a piece of gear has. Note: Still have to determine if this changes for gear with an increased number of slots using Super Sea Snails.
+* thumbnail : the location of a thumbnail of the gear.
+* image : the location of the image of the gear.
+* brand : A standard [brand](#brand) object that contains the gear's brand. 
