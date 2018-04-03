@@ -53,6 +53,18 @@ The gear object describes a piece of gear, be it something a player was wearing 
 
 ## Skill <a name="#skill"></a>
 ###### [Back to Top](#top)
+```json
+"skill":{
+       "id":"1",
+       "name":"Ink Saver (Main)",
+       "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
+}
+```
+The Skill object describes an Ability that is on a piece of gear. Some abilities are not chunkable and can only be on certain kinds of gear. The Skill object consists of three fields,
+* id: A unique id for the skill.
+* name: The name of the skill in the requested language.
+* image: The image of the skill. Note: This image does not have the black background that is present in the app and game.
+
 ## Special <a name="#special"></a>
 ###### [Back to Top](#top)
 ```json
@@ -63,7 +75,7 @@ The gear object describes a piece of gear, be it something a player was wearing 
        "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
 }
 ```
-The Special object describes a Special Weapon that is generally contained in a Weapon Object. This object contains 4 fields,
+The Special object describes a Special Weapon that is generally contained in a Weapon Object. This object contains four fields,
 * id: The unique id of the special.
 * name: The name of the special in the requested language.
 * image_a: The location of an image of the special with a pink ink color.
@@ -73,6 +85,18 @@ The Special object describes a Special Weapon that is generally contained in a W
 ###### [Back to Top](#top)
 ## Stage <a name="stage"></a>
 ###### [Back to Top](#top)
+```json
+"stage":{
+       "id":"1",
+       "name":"The Reef",
+       "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
+}
+```
+The Stage Object describes a multiplayer stage in the standard rotation. Salmon Run and Single Player maps are not described using this object. This object consists of three fields,
+* id: A unique id for the stage.
+* name: The Name of the stage in the requested language.
+* image: The Location of the image of the stage. Note: Stages added after the release of the game (Manta Maria onward) have a higher resolution image than those that released with the game.
+
 ## Sub <a name="sub"></a>
 ###### [Back to Top](#top)
 ```json
@@ -83,7 +107,7 @@ The Special object describes a Special Weapon that is generally contained in a W
        "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
 }
 ```
-The Sub object describes a Sub Weapon, and is generally contained inside of a Weapon object. This object contains 4 fields,
+The Sub object describes a Sub Weapon, and is generally contained inside of a Weapon object. This object contains four fields,
 * id: A unique id for the sub weapon.
 * name: The name of the sub weapon in the requested language.
 * image_a: The location of an image of the sub weapon with pink ink colors.
