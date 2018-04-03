@@ -55,7 +55,7 @@ The gear object describes a piece of gear, be it something a player was wearing 
 ###### [Back to Top](#top)
 ```json
 "skill":{
-       "id":"1",
+       "id":"0",
        "name":"Ink Saver (Main)",
        "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
 }
@@ -87,7 +87,7 @@ The Special object describes a Special Weapon that is generally contained in a W
 ###### [Back to Top](#top)
 ```json
 "stage":{
-       "id":"1",
+       "id":"0",
        "name":"The Reef",
        "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
 }
