@@ -73,12 +73,12 @@ This field is a JSON object that contains four fields
 ### Challenge Object
 Sample 
 ```json
-       "last_archived_challenge":{
-                 "paint_points":611000,
-                 "name":"Monaco",
-                 "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
-                 "key":"principality_of_monaco"
-       }
+"last_archived_challenge":{
+       "paint_points":611000,
+       "name":"Monaco",
+       "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
+       "key":"principality_of_monaco"
+}
 ```
 
 The challenge object contains four fields,
@@ -106,9 +106,9 @@ This field is an object with three fields,
 
 ### Reward Gear
 ```json
-       "reward_gear":{
-                 "available_time": 1517443200,
-                 "gear":{
+"reward_gear":{
+       "available_time": 1517443200,
+       "gear":{
                        "id":"21002",
                        "kind":"head",
                        "name":"Welding Mask",
@@ -120,8 +120,8 @@ This field is an object with three fields,
                               "name":"Grizzco",
                               "image":"/images/brand/ec85f17c315e0a1ea4dee55041fd30a88d6aba93.png"
                        }
-                  }
        }
+}
 ```
 The reward gear object is quite simple, consisting of two fields,
 * available_time: epoch time of when the gear becomes available.
@@ -130,21 +130,21 @@ The reward gear object is quite simple, consisting of two fields,
 
 ### Schedule Object
 ```json
-       "schedule":{
-                 "start_time":1519171200,
-                 "end_time":1519279200,
-                 "stage":{
-                        "name":"Marooner's Bay",
-                        "image":"/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
-                 },
-                 "weapons":[
-                        {
-                         "id":"200",
-                         "name":"Luna Blaster",
-                         "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
-                         "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
-                         "sub":{
-                               "id":"0",
+"schedule":{
+       "start_time":1519171200,
+       "end_time":1519279200,
+       "stage":{
+              "name":"Marooner's Bay",
+              "image":"/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
+       },
+       "weapons":[
+              {
+               "id":"200",
+               "name":"Luna Blaster",
+               "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
+               "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
+               "sub":{
+                     "id":"0",
                                "name":"Splat Bomb",
                                "image_a":"/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
                                "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
@@ -156,8 +156,8 @@ The reward gear object is quite simple, consisting of two fields,
                                "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
                          }
                        }
-                 ]
-       }
+       ]
+}
 
 ```
 
