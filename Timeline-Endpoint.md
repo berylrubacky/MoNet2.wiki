@@ -153,6 +153,6 @@ The schedule object consists of five fields,
 * start_time: the epoch time of when current/upcoming salmon run shift started/will start.
 * end_time: the epoch time of when the current/upcoming salmon run shift will end.
 * stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard Stage Object
-* weapons: a list of standard weapon objects containing the weapons that will be available in the next shift
+* weapons: a list of [standard weapon objects](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon) containing the weapons that will be available in the next shift
 
 ---
