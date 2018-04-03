@@ -114,7 +114,7 @@ Weapon ids can be used to determine what "classification" a weapon is.
 
 |    Class   | Lowest Id | Highest Id |
 |:----------:|:---------:|:----------:|
-| Shooters   |     0     |     999    |
+| Shooters*  |     0     |     999    |
 | Brushes    |    1000   |    1999    |
 | Chargers   |    2000   |    2999    |
 | Sloshers   |    3000   |    3999    |
@@ -122,3 +122,4 @@ Weapon ids can be used to determine what "classification" a weapon is.
 | Dualies    |    5000   |    5999    |
 | Brellas    |    6000   |    6999    |
 
+* Blasters are considered Shooters in the Splatnet API
