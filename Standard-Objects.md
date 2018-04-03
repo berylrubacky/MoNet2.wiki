@@ -1,3 +1,4 @@
+<a name="top"></a>
 Some Objects in the Splatnet API keep the same format to describe the same things, despite being found in separate endpoints. Gear, Stages, Weapons, and more can be found described using the same format from the schedule endpoint to the battles endpoints.
 
 ## Objects
@@ -89,3 +90,4 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
 * image_b: The location of an image of the sub weapon with green ink colors.
 
 ## Weapon <a name="weapon"></a>
+###### [Back to Top](#top)
