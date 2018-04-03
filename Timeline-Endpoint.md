@@ -108,19 +108,7 @@ This field is an object with three fields,
 ```json
 "reward_gear":{
        "available_time": 1517443200,
-       "gear":{
-                       "id":"21002",
-                       "kind":"head",
-                       "name":"Welding Mask",
-                       "rarity":2,
-                       "thumbnail":"/images/head/9b23264d0019935aaeccc832ef4ef747757e8836.png",
-                       "image":"/images/head/680bf0003a876a5a2be4bc7108d7fb5dfd5c8789.png",
-                       "brand":{
-                              "id":"97",
-                              "name":"Grizzco",
-                              "image":"/images/brand/ec85f17c315e0a1ea4dee55041fd30a88d6aba93.png"
-                       }
-       }
+       "gear":{}
 }
 ```
 The reward gear object is quite simple, consisting of two fields,
