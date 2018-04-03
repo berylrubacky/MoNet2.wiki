@@ -12,7 +12,7 @@ Some Objects in the Splatnet API keep the same format to describe the same thing
 * [Weapon](#weapon)
 
 ## Brand <a name="brand"></a>
-
+###### [Back to Top](#top)
 ```json
 "brand":{
        "id":"97",
@@ -30,7 +30,7 @@ The brand object is usually contained in a Standard [Gear](#gear) object. It des
 
 
 ## Gear <a name="gear"></a>
-
+###### [Back to Top](#top)
 ```json
 "gear":{
        "id":"21002",
@@ -52,9 +52,9 @@ The gear object describes a piece of gear, be it something a player was wearing 
 * brand : A standard [brand](#brand) object that contains the gear's brand. 
 
 ## Skill <a name="#skill"></a>
-
+###### [Back to Top](#top)
 ## Special <a name="#special></a>
-
+###### [Back to Top](#top)
 ```json
 "special":{
        "id":"11",
@@ -70,11 +70,11 @@ The Special object describes a Special Weapon that is generally contained in a W
 * image_b: The location of an image of the special with a green ink color.
 
 ## Splatfest <a name="splatfest"></a>
-
+###### [Back to Top](#top)
 ## Stage <a name="stage"></a>
-
+###### [Back to Top](#top)
 ## Sub <a name="sub"></a>
-
+###### [Back to Top](#top)
 ```json
 "sub":{
        "id":"0",
@@ -91,3 +91,13 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
 
 ## Weapon <a name="weapon"></a>
 ###### [Back to Top](#top)
+```json
+"weapon":{
+       "id":"200",
+       "name":"Luna Blaster",
+       "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
+       "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
+       "sub":{},
+       "special":{}
+}
+```
