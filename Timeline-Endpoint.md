@@ -14,10 +14,10 @@ The response consists of a JSON object with eight fields. These are
 * [weapon_availability](#weapon)
 * [challenge](#challenge)
 * [coop](#coop)
-* onlineshop
-* schedule
-* stats
-* udemae
+* [onlineshop](#shop)
+* [schedule](#schedule)
+* [stats](#stats)
+* [udemae](#rank)
 
 ## unique_id <a name="id"></a>
 ###### [Back to Top](#top)
@@ -102,7 +102,7 @@ This field is an object with three fields,
 * reward gear: An object that describes the current month's reward gear.
 * schedule: The current or upcoming Salmon Run Shift.
 
-### Reward Gear
+### Reward Gear Object
 ```json
 "reward_gear":{
        "available_time": 1517443200,
@@ -134,3 +134,14 @@ The schedule object consists of five fields,
 * stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard stage object
 * weapons: a list of [standard weapon objects](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon) containing the weapons that will be available in the next shift
 
+## onlineshop <a name="shop"></a>
+###### [Back to Top](#top)
+
+## schedule <a name="schedule"></a>
+###### [Back to Top](#top)
+
+## stats <a name="stats"></a>
+###### [Back to Top](#top)
+
+## udemae <a name="rank"></a>
+###### [Back to Top](#top)
