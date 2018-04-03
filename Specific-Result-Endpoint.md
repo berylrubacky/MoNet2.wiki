@@ -1,4 +1,4 @@
-# Specific Result Endpoint <a name="top"></a>
+<a name="top"></a>
 The Specific Result ndpoint returns a JSON file containing details on a specific battle. Only the last 50 battles can be accessed, as long as they are younger than 6 months.
 
 ## Parameters
