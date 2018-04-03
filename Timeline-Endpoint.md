@@ -101,7 +101,7 @@ The challenge object contains four fields,
 
 This field is an object with three fields,
 * importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
-* reward gear: an object that describes the current month's reward gear.
+* reward gear: An object that describes the current month's reward gear.
 * schedule: The current or upcoming Salmon Run Shift.
 
 ### Reward Gear
@@ -113,7 +113,7 @@ This field is an object with three fields,
 ```
 The reward gear object is quite simple, consisting of two fields,
 * available_time: epoch time of when the gear becomes available.
-* gear: a gear object that contains the reward gear.
+* gear: A Standard [gear object](https://github.com/msruback/MoNet2/wiki/Standard-Objects#gear) containing the current month's reward gear.
 
 
 ### Schedule Object
