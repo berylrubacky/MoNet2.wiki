@@ -25,6 +25,7 @@ The response consists of a JSON object with eight fields. These are
 This field contains the user's unique id, which is commonly passed as a header.
 
 ## weapon_availability <a name="weapon"></a>
+###### [Back to Top](#top)
 
 Sample 
 ```json
@@ -64,10 +65,10 @@ Sample
 ```
 
 This field is a JSON object that contains four fields
-* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
-* paint_points: the amount of ink the player has inked.
-* next_challenge: this field is a challenge object that contains the challenge that is currently being worked toward.
-* last_archived_challenge: this field is a challenge object that contains the last challenge completed.
+* importance: A number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* paint_points: The amount of ink the player has inked.
+* next_challenge: This field is a challenge object that contains the challenge that is currently being worked toward.
+* last_archived_challenge: This field is a challenge object that contains the last challenge completed.
 
 ### Challenge Object
 Sample 
@@ -81,10 +82,10 @@ Sample
 ```
 
 The challenge object contains four fields,
-* paint_points: the amount of ink the player has to ink to achieve the challenge.
-* name: the name of the challenge in the user's language.
-* image: the end of the url where the image for the challenge is hosted.
-* key: a constant name that is not dependable on language.
+* paint_points: The amount of ink the player has to ink to achieve the challenge.
+* name: The name of the challenge in the user's language.
+* image: The Location where the challenge image is hosted.
+* key: A constant name that is not dependable on language.
 
 
 ## coop <a name="coop"></a>
@@ -110,8 +111,8 @@ This field is an object with three fields,
 }
 ```
 The reward gear object is quite simple, consisting of two fields,
-* available_time: epoch time of when the gear becomes available.
-* gear: A Standard [gear object](https://github.com/msruback/MoNet2/wiki/Standard-Objects#gear) containing the current month's reward gear.
+* available_time: Epoch time of when the gear becomes available.
+* gear: A [standard gear object](https://github.com/msruback/MoNet2/wiki/Standard-Objects#gear) containing the current month's reward gear.
 
 
 ### Schedule Object
@@ -150,6 +151,6 @@ The reward gear object is quite simple, consisting of two fields,
 The schedule object consists of five fields,
 * start_time: the epoch time of when current/upcoming salmon run shift started/will start.
 * end_time: the epoch time of when the current/upcoming salmon run shift will end.
-* stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard Stage Object
+* stage: an object with the name and image of the salmon run stage the current/upcoming shift is on. NOTE: This is not a standard stage object
 * weapons: a list of [standard weapon objects](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon) containing the weapons that will be available in the next shift
 
