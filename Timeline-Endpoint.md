@@ -31,8 +31,7 @@ Sample
 ```json
 "weapon_availability":{
        "importance": 0.5,
-       "availabilities":[
-       ]
+       "availabilities":[]
 }
 ```
 
@@ -124,26 +123,7 @@ The reward gear object is quite simple, consisting of two fields,
               "name":"Marooner's Bay",
               "image":"/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
        },
-       "weapons":[
-              {
-               "id":"200",
-               "name":"Luna Blaster",
-               "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
-               "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
-               "sub":{
-                     "id":"0",
-                               "name":"Splat Bomb",
-                               "image_a":"/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
-                               "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
-                         },
-                         "special":{
-                               "id":"11",
-                               "name":"Baller",
-                               "image_a":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
-                               "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
-                         }
-                       }
-       ]
+       "weapons":[]
 }
 
 ```
