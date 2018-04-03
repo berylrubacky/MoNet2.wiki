@@ -101,3 +101,10 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
        "special":{}
 }
 ```
+The Weapon Object describes a weapon. It consists of six fields,
+* id: The unique id of the weapon.
+* name: The name of the weapon in the requested language.
+* image: The location of an image of the weapon.
+* thumbnail: The location of a thumbnail of the weapon.
+* sub: a [standard sub object](#sub) describing the weapon's sub weapon.
+* special: a [standard special object](#special) describing the weapon's special weapon.
