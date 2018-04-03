@@ -37,15 +37,16 @@ Sample
 
 This field is a JSON object that contains two fields
 * importance: a number between 0 and 1 to determine the position the data appears in the official app, is -1 if irrelevant.
+* availabilities: A JSON array that contains Availability objects
 
+### Availability Object
 ```json
 {
     "release_time": 1519437600,
     "weapon":{}
 }
 ```
-
-* availabilities: A JSON array that will contain JSON objects with these two fields  
+An Availability Object contains two fields,
   * release_time: An epoch time(in seconds) when the weapon will be released
   * weapon: A [standard weapon object](https://github.com/msruback/MoNet2/wiki/Standard-Objects#weapon)
 
