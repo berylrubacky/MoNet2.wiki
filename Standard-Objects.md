@@ -113,20 +113,12 @@ The Weapon Object describes a weapon. It consists of six fields,
 Weapon ids can be used to determine what "classification" a weapon is.
 
 |    Class   | Lowest Id | Highest Id |
-
 |------------|-----------|------------|
-
 | Shooters   |     0     |    1000    |
-
 | Brushes    |    1000   |    2000    |
-
 | Chargers   |    2000   |    3000    |
-
 | Sloshers   |    3000   |    4000    |
-
 | Splatlings |    4000   |    5000    |
-
 | Dualies    |    5000   |    6000    |
-
 | Brellas    |    6000   |    7000    |
 
