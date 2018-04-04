@@ -12,5 +12,17 @@ X-Unique-Id: this header should contain the user's unique id. It is not required
 
 ## Response
 The response contains at most twenty one fields, with the actual amount being dependent on the battle
+### Basic Fields
 ``` json
+{
+    "battle_number":0,
+    "type":"regular",
+    "rule":{},
+    "stage":{},
+    "start_time":123456789
+    "my_team_result":{},
+    "my_team_members":[],
+    "other_team_result":{},
+    "other_team_members":[]
+}
 ```
