@@ -5,12 +5,14 @@ Some Objects in the Splatnet API keep the same format to describe the same thing
 * [Brand](#brand)
 * [Gear](#gear)
 * [Game Mode](#gamemode)
+* [Player](#player)
 * [Rule](#rule)
 * [Skill](#skill)
 * [Special](#special)
 * [Splatfest](#splatfest)
 * [Stage](#stage)
 * [Sub](#sub)
+* [User](#user)
 * [Weapon](#weapon)
 
 ## Brand <a name="brand"></a>
@@ -65,6 +67,20 @@ The Game Mode object describes the game mode a battle or time period is. It cons
 * key: A field that contains the key for the mode. Use this field for comparisons, as it will stay the same for all languages and only change to reflect a change in mode. Values can be "regular", "gachi", "league", and "fes_solo".
 * name: A field that contains the name of the mode in the requested languages. Use this for displaying the mode.
 
+## Player <a name="player"></a>
+###### [Back to Top](#top)
+```json
+"player_result":{
+       "game_paint_point":1187,
+       "assist_count":2,
+       "kill_count":11,
+       "death_count":1,
+       "special_count":4,
+       "player":{},
+       "sort_score":0
+}
+```
+
 ## Rule <a name="rule"></a>
 ###### [Back to Top](#top)
 ```json
@@ -112,6 +128,7 @@ The Special object describes a Special Weapon that is generally contained in a W
 
 ## Splatfest <a name="splatfest"></a>
 ###### [Back to Top](#top)
+
 ## Stage <a name="stage"></a>
 ###### [Back to Top](#top)
 ```json
@@ -141,6 +158,24 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
 * name: The name of the sub weapon in the requested language.
 * image_a: The location of an image of the sub weapon with pink ink colors.
 * image_b: The location of an image of the sub weapon with green ink colors.
+
+## User <a name="user"></a>
+###### [Back to Top](#top)
+```json
+"player": {
+       "principal_id": "1234567890abc",
+       "nickname": "MattyWatty",
+       "player_rank": 40,
+       "star_rank": 0,
+       "udemae": {},
+       "head_skills": {},
+       "head": {},
+       "clothes_skills": {},
+       "clothes": {},
+       "shoes_skills": {},
+       "shoes": {}
+}
+```
 
 ## Weapon <a name="weapon"></a>
 ###### [Back to Top](#top)
