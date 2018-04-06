@@ -53,13 +53,34 @@ The gear object describes a piece of gear, be it something a player was wearing 
 * image : the location of the image of the gear.
 * brand : A standard [brand](#brand) object that contains the gear's brand.
 
-## Game Mode <a name="#gamemode"></a>
+## Game Mode <a name="gamemode"></a>
 ###### [Back to Top](#top)
+```json
+"game_mode":{
+       "key":"regular",
+       "name":"Regular Battle"
+}
+```
+The Game Mode object describes the game mode a battle or time period is. It consists of two objects,
+* key: A field that contains the key for the mode. Use this field for comparisons, as it will stay the same for all languages and only change to reflect a change in mode. Values can be "regular", "gachi", "league", and "fes_solo".
+* name: A field that contains the name of the mode in the requested languages. Use this for displaying the mode.
 
-## Rule <a name="#rule"></a>
+## Rule <a name="rule"></a>
 ###### [Back to Top](#top)
+```json
+"rule":{
+       "multiline_name": "Turf War",
+       "name":"Turf War",
+       "key":"turf_war"
+}
+```
+The Rule object describes the rule that a Time Period or Battle has. It consists of three fields
+* multiline_name: A field that presumably contains a formated string that allows the name to wrap
+* name: A field that contains the name of the rule in the language requested
+* key: A field that contains the key of the rule. This will not change based on language and should be used for comparisons. Values can be "turf_war", "splat_zones", "tower_control", "rainmaker", and "clam_blitz"
 
-## Skill <a name="#skill"></a>
+
+## Skill <a name="skill"></a>
 ###### [Back to Top](#top)
 ```json
 "skill":{
@@ -73,7 +94,7 @@ The Skill object describes an Ability that is on a piece of gear. Some abilities
 * name: The name of the skill in the requested language.
 * image: The image of the skill. Note: This image does not have the black background that is present in the app and game.
 
-## Special <a name="#special"></a>
+## Special <a name="special"></a>
 ###### [Back to Top](#top)
 ```json
 "special":{
