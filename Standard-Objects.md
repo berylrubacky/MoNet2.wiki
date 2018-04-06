@@ -17,9 +17,9 @@ Some Objects in the Splatnet API keep the same format to describe the same thing
 ###### [Back to Top](#top)
 ```json
 "brand":{
-       "id":"97",
-       "name":"Grizzco",
-       "image":"/images/brand/ec85f17c315e0a1ea4dee55041fd30a88d6aba93.png"
+       "id": "2",
+       "name": "Krak-On",
+       "image": "/images/brand/9ac5752790dd6dbdc7a427df95e1bfe89fe318e0.png",
        "frequent_skill":{}
 }
 ```
@@ -28,20 +28,20 @@ The brand object is usually contained in a Standard [Gear](#gear) object. It des
 * id: A unique id for the brand
 * name: The name of the brand in the requested language
 * image: The location of the logo of the brand
-* frequent_skill: A standard skill object contain the skill that the gear is most likely to roll. Note: Despite the example including this field for Grizzco, this field does not appear for brands without frequent skills. This also applies to Cuttlefish and Amiibo branded gear.
+* frequent_skill: A standard skill object contain the skill that the gear is most likely to roll. Note: This field does not appear for brands without frequent skills. This applies to Cuttlefish, Grizzco, and Amiibo branded gear.
 
 
 ## Gear <a name="gear"></a>
 ###### [Back to Top](#top)
 ```json
 "gear":{
-       "id":"21002",
-       "kind":"head",
-       "name":"Welding Mask",
-       "rarity":2,
-       "thumbnail":"/images/head/9b23264d0019935aaeccc832ef4ef747757e8836.png",
-       "image":"/images/head/680bf0003a876a5a2be4bc7108d7fb5dfd5c8789.png",
-       "brand":{}
+       "id": "21002",
+       "kind": "head",
+       "name": "Welding Mask",
+       "rarity": 2,
+       "thumbnail": "/images/head/9b23264d0019935aaeccc832ef4ef747757e8836.png",
+       "image": "/images/head/680bf0003a876a5a2be4bc7108d7fb5dfd5c8789.png",
+       "brand": {}
 }
 ```
 The gear object describes a piece of gear, be it something a player was wearing in a battle, or something for sale in Annie's shop. This object contains seven fields,
@@ -56,9 +56,9 @@ The gear object describes a piece of gear, be it something a player was wearing 
 ## Game Mode <a name="gamemode"></a>
 ###### [Back to Top](#top)
 ```json
-"game_mode":{
-       "key":"regular",
-       "name":"Regular Battle"
+"game_mode": {
+       "key": "regular",
+       "name": "Regular Battle"
 }
 ```
 The Game Mode object describes the game mode a battle or time period is. It consists of two objects,
@@ -68,10 +68,10 @@ The Game Mode object describes the game mode a battle or time period is. It cons
 ## Rule <a name="rule"></a>
 ###### [Back to Top](#top)
 ```json
-"rule":{
+"rule": {
        "multiline_name": "Turf War",
-       "name":"Turf War",
-       "key":"turf_war"
+       "name": "Turf War",
+       "key": "turf_war"
 }
 ```
 The Rule object describes the rule that a Time Period or Battle has. It consists of three fields
@@ -83,10 +83,10 @@ The Rule object describes the rule that a Time Period or Battle has. It consists
 ## Skill <a name="skill"></a>
 ###### [Back to Top](#top)
 ```json
-"skill":{
-       "id":"0",
-       "name":"Ink Saver (Main)",
-       "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
+"skill": {
+       "id": "0",
+       "name": "Ink Saver (Main)",
+       "image": "/images/skill/04b1de71fba1f14197b9163503955c52fd74858b.png"
 }
 ```
 The Skill object describes an Ability that is on a piece of gear. Some abilities are not chunkable and can only be on certain kinds of gear. The Skill object consists of three fields,
@@ -97,11 +97,11 @@ The Skill object describes an Ability that is on a piece of gear. Some abilities
 ## Special <a name="special"></a>
 ###### [Back to Top](#top)
 ```json
-"special":{
-       "id":"11",
-       "name":"Baller",
-       "image_a":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
-       "image_b":"/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
+"special": {
+       "id": "11",
+       "name": "Baller",
+       "image_a": "/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png",
+       "image_b": "/images/special/caf32476e5010e27a4ef9923dbe323978b1d7510.png"
 }
 ```
 The Special object describes a Special Weapon that is generally contained in a Weapon Object. This object contains four fields,
@@ -115,10 +115,10 @@ The Special object describes a Special Weapon that is generally contained in a W
 ## Stage <a name="stage"></a>
 ###### [Back to Top](#top)
 ```json
-"stage":{
-       "id":"0",
-       "name":"The Reef",
-       "image":"/images/special/3e9cd3e60367fbe82d6237a10fdc826d695b9fa0.png"
+"stage": {
+       "id": "0",
+       "name": "The Reef",
+       "image": "/images/stage/98baf21c0366ce6e03299e2326fe6d27a7582dce.png"
 }
 ```
 The Stage Object describes a multiplayer stage in the standard rotation. Salmon Run and Single Player maps are not described using this object. This object consists of three fields,
@@ -129,11 +129,11 @@ The Stage Object describes a multiplayer stage in the standard rotation. Salmon 
 ## Sub <a name="sub"></a>
 ###### [Back to Top](#top)
 ```json
-"sub":{
-       "id":"0",
-       "name":"Splat Bomb",
-       "image_a":"/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
-       "image_b":"/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
+"sub": {
+       "id": "0",
+       "name": "Splat Bomb",
+       "image_a": "/images/sub/d2eaeec524d28ef315a13f8a9e11dd1039cb78aa.png",
+       "image_b": "/images/sub/b13bf755b279af83904892fae01cd98c866dfec7.png"
 }
 ```
 The Sub object describes a Sub Weapon, and is generally contained inside of a Weapon object. This object contains four fields,
@@ -145,13 +145,13 @@ The Sub object describes a Sub Weapon, and is generally contained inside of a We
 ## Weapon <a name="weapon"></a>
 ###### [Back to Top](#top)
 ```json
-"weapon":{
-       "id":"200",
-       "name":"Luna Blaster",
-       "image":"/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
-       "thumbnail":"/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
-       "sub":{},
-       "special":{}
+"weapon": {
+       "id": "200",
+       "name": "Luna Blaster",
+       "image": "/images/weapon/3f840ce3cc5ac0b8cbf7451079b57e807d8b95f1.png",
+       "thumbnail": "/images/weapon/2764365e99414ebb3f8b62548beb4dd5f65b70b2.png",
+       "sub": {},
+       "special": {}
 }
 ```
 The Weapon Object describes a weapon. It consists of six fields,
