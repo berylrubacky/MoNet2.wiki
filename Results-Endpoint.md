@@ -66,3 +66,13 @@ The Simple Battle Object does vary depending on the type of the battle, however 
        "player_result": {}
 }
 ```
+This basic form of the battle object, all other forms are share these fields and are based off of this object. It consists of nine fields,
+* battle_number: The unique id of the battle, this is used to obtain more details on a specific battle using the Specific Result endpoint.
+* start_time: The Epoch time of when the battle started.
+* stage: A standard stage object containing the stage the battle occured on.
+* type: A field containing the game mode of the battle, can be "regular", "gachi", "league",and "fes".
+* game_mode: A standard game mode object containing the game mode of the battle.
+* rule: A standard rule object containing the rule the battle was under.
+* my_team_result: A battle result object that contains the user's team's result.
+* other_team_result: A battle result object that contains the other team's result.
+* player_result: A standard player object that contains the player's stats.
