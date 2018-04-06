@@ -3,7 +3,7 @@ The timeline endpoint returns a JSON file containing the information used to pop
 
 ## Location
 
-https://app.splatoon2.nintendo.net/api/results
+https://app.splatoon2.nintendo.net/api/timeline
 
 ## Headers
 
