@@ -142,7 +142,7 @@ The schedule object consists of five fields,
 ###### [Back to Top](#top)
 ```json
 "online_shop":{
-       "importance": 0.105
+       "importance": 0.105,
        "merchandise": {}
 }
 ```
@@ -155,10 +155,10 @@ The Online Shop field describes the next expiring gear on the Splatnet Store, it
 ###### [Back to Top](#top)
 ```json
 "schedule":{
-       "importance": 0.105
+       "importance": 0.105,
        "schedules": {
-              "regular": []
-              "gachi": []
+              "regular": [],
+              "gachi": [],
               "league": []
        }
 }
@@ -171,7 +171,7 @@ The Schedules field contains the current map rotation for the modes available. I
 ###### [Back to Top](#top)
 ```json
 "stats":{
-       "importance": 0.105
+       "importance": 0.105,
        "recents": []
 }
 ```
