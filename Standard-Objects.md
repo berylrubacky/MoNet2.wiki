@@ -200,16 +200,16 @@ The Weapon Object describes a weapon. It consists of six fields,
 ### Weapon Id Ranges
 Weapon ids can be used to determine what "class" and "subclass" a weapon is.
 
-|            |  Shooters |  Brushes   | Chargers | Sloshers | Splatlings | Dualies | Brellas |
-|            |  0000     |   1000     |  2000    |   3000   |   4000     |  5000   | 6000    |
-|:----------:|:---------:|:----------:|:--------:|:--------:|:----------:|:-------:|:-------:|
-| 0 - 99     |  Shooters |  Rollers   | Chargers | Sloshers | Splatlings | Dualies | Brellas |
-| 100 - 199  |           |  Brushes   |          |          |            |         |         |
-| 200 - 299  |  Blasters |            |          |          |            |         |         |
-| 300 - 399  | Nozzlenose|            |          |          |            |         |         |
-| 400 - 499  |  Squeezer |            |          |          |            |         |         |
+|             |  Shooters (0000) |  Brushes (1000)   | Chargers (2000) | Sloshers (3000) | Splatlings (4000) | Dualies (5000) | Brellas (6000) |
+|:-----------:|:----------:|:----------:|:--------:|:--------:|:----------:|:-------:|:-------:|
+|  0 \- 99    |  Shooters  |  Rollers   | Chargers | Sloshers | Splatlings | Dualies | Brellas |
+| 100 \- 199  |            |  Brushes   |          |          |            |         |         |
+| 200 \- 299  |  Blasters  |            |          |          |            |         |         |
+| 300 \- 399  | Nozzlenoses |            |          |          |            |         |         |
+| 400 \- 499  |  Squeezer  |            |          |          |            |         |         |
 
 Weapon ids can also be used to determine whether a weapon is a variation or an original, using the last digit.
-|   | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| | Original | Variation | | | | Hero | | | | |
+
+|   |     0    |     1     | 2 | 3 | 4 |   5  | 6 | 7 | 8 | 9 |
+|:-:|:--------:|:---------:|:-:|:-:|:-:|:----:|:-:|:-:|:-:|:-:|
+|   | Original | Variation |   |   |   | Hero |   |   |   |   |
