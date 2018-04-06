@@ -4,6 +4,8 @@ Some Objects in the Splatnet API keep the same format to describe the same thing
 ## Objects
 * [Brand](#brand)
 * [Gear](#gear)
+* [Game Mode](#gamemode)
+* [Rule](#rule)
 * [Skill](#skill)
 * [Special](#special)
 * [Splatfest](#splatfest)
@@ -49,7 +51,13 @@ The gear object describes a piece of gear, be it something a player was wearing 
 * rarity : The number of stars a piece of gear has. Note: Still have to determine if this changes for gear with an increased number of slots using Super Sea Snails.
 * thumbnail : the location of a thumbnail of the gear.
 * image : the location of the image of the gear.
-* brand : A standard [brand](#brand) object that contains the gear's brand. 
+* brand : A standard [brand](#brand) object that contains the gear's brand.
+
+## Game Mode <a name="#gamemode"></a>
+###### [Back to Top](#top)
+
+## Rule <a name="#rule"></a>
+###### [Back to Top](#top)
 
 ## Skill <a name="#skill"></a>
 ###### [Back to Top](#top)
