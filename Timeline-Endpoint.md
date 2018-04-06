@@ -47,7 +47,7 @@ This field is a JSON object that contains two fields
 ```json
 {
     "release_time": 1519437600,
-    "weapon":{}
+    "weapon": {}
 }
 ```
 An Availability Object contains two fields,
@@ -62,9 +62,9 @@ Sample
 ```json
 "challenge":{
        "importance": 0.1,
-       "paint_points":927577,
-       "next_challenge":{},
-       "last_archived_challenge":{}
+       "paint_points": 927577,
+       "next_challenge": {},
+       "last_archived_challenge": {}
 }
 ```
 
@@ -97,8 +97,8 @@ The challenge object contains four fields,
 ```json
 "coop":{
        "importance": 0.7,
-       "reward_gear":{},
-       "schedule":{}
+       "reward_gear": {},
+       "schedule": {}
 }
 ```
 
@@ -111,7 +111,7 @@ This field is an object with three fields,
 ```json
 "reward_gear":{
        "available_time": 1517443200,
-       "gear":{}
+       "gear": {}
 }
 ```
 The reward gear object is quite simple, consisting of two fields,
@@ -122,13 +122,13 @@ The reward gear object is quite simple, consisting of two fields,
 ### Schedule Object
 ```json
 "schedule":{
-       "start_time":1519171200,
-       "end_time":1519279200,
-       "stage":{
-              "name":"Marooner's Bay",
-              "image":"/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
+       "start_time": 1519171200,
+       "end_time": 1519279200,
+       "stage": {
+              "name": "Marooner's Bay",
+              "image": "/images/coop_stage/e07d73b7d9f0c64e552b34a2e6c29b8564c63388.png"
        },
-       "weapons":[]
+       "weapons": []
 }
 ```
 
@@ -142,8 +142,8 @@ The schedule object consists of five fields,
 ###### [Back to Top](#top)
 ```json
 "online_shop":{
-       "importance":0.105
-       "merchandise":{}
+       "importance": 0.105
+       "merchandise": {}
 }
 ```
 The Online Shop field describes the next expiring gear on the Splatnet Store, it consists of two fields,
@@ -155,11 +155,11 @@ The Online Shop field describes the next expiring gear on the Splatnet Store, it
 ###### [Back to Top](#top)
 ```json
 "schedule":{
-       "importance":0.105
-       "schedules":{
-              "regular":[]
-              "gachi":[]
-              "league":[]
+       "importance": 0.105
+       "schedules": {
+              "regular": []
+              "gachi": []
+              "league": []
        }
 }
 ```
@@ -171,8 +171,8 @@ The Schedules field contains the current map rotation for the modes available. I
 ###### [Back to Top](#top)
 ```json
 "stats":{
-       "importance":0.105
-       "recents":[]
+       "importance": 0.105
+       "recents": []
 }
 ```
 The Stats field contains two fields,
