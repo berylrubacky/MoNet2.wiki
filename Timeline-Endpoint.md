@@ -177,7 +177,7 @@ The Schedules field contains the current map rotation for the modes available. I
 ```
 The Stats field contains two fields,
 * importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
-* recents: an array of the four past battles. These follow the same general rules of battles stored on Splatnet, and are simple Battle objects
+* recents: an array of the four past battles. These follow the same general rules of battles stored on Splatnet, and are [simple Battle objects](https://github.com/msruback/MoNet2/wiki/Results-Endpoint#simple-battle-object)
 
 ## udemae <a name="rank"></a>
 ###### [Back to Top](#top)
