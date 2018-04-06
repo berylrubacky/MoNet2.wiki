@@ -33,9 +33,9 @@ This field contains the user's unique id, which is commonly passed as a header.
 
 Sample 
 ```json
-"weapon_availability":{
+"weapon_availability": {
        "importance": 0.5,
-       "availabilities":[]
+       "availabilities": []
 }
 ```
 
@@ -77,11 +77,11 @@ This field is a JSON object that contains four fields
 ### Challenge Object
 Sample 
 ```json
-"last_archived_challenge":{
-       "paint_points":611000,
-       "name":"Monaco",
-       "image":"/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
-       "key":"principality_of_monaco"
+"last_archived_challenge": {
+       "paint_points": 611000,
+       "name": "Monaco",
+       "image": "/images/challenge/5758acd12ffff602c526bacd710b918f42647afe.png",
+       "key": "principality_of_monaco"
 }
 ```
 
