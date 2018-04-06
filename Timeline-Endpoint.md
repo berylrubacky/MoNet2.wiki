@@ -126,7 +126,6 @@ The reward gear object is quite simple, consisting of two fields,
        },
        "weapons":[]
 }
-
 ```
 
 The schedule object consists of five fields,
@@ -137,12 +136,45 @@ The schedule object consists of five fields,
 
 ## onlineshop <a name="shop"></a>
 ###### [Back to Top](#top)
+```json
+"online_shop":{
+       "importance":0.105
+       "merchandise":{}
+}
+```
+The Online Shop field describes the next expiring gear on the Splatnet Store, it consists of two fields,
+* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* merchandise: a merchandise object containing the merchandise that will be expiring
+
 
 ## schedule <a name="schedule"></a>
 ###### [Back to Top](#top)
+```json
+"schedule":{
+       "importance":0.105
+       "schedules":{
+              "regular":[]
+              "gachi":[]
+              "league":[]
+       }
+}
+```
+The Schedules field contains the current map rotation for the modes available. It behaves much the same as the schedules endpoint, however each array only contains one time period object. It contains two fields,
+* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* schedules: an object containing the "regular","gachi"(ranked), and "league" arrays, which in turn contain time period objects
 
 ## stats <a name="stats"></a>
 ###### [Back to Top](#top)
+```json
+"stats":{
+       "importance":0.105
+       "recents":[]
+}
+```
+The Stats field contains two fields,
+* importance: a number between 0 and 1 that determines the position the data appears in the official app, is -1 if irrelevant.
+* recents: an array of the four past battles. These follow the same general rules of battles stored on Splatnet, and are simple Battle objects
 
 ## udemae <a name="rank"></a>
 ###### [Back to Top](#top)
+Presumably League information is stored here. 
