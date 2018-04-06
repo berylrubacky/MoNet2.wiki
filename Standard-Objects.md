@@ -210,6 +210,6 @@ Weapon ids can be used to determine what "class" and "subclass" a weapon is.
 
 Weapon ids can also be used to determine whether a weapon is a variation or an original, using the last digit.
 
-|   |     0    |     1     | 2 | 3 | 4 |   5  | 6 | 7 | 8 | 9 |
-|:-:|:--------:|:---------:|:-:|:-:|:-:|:----:|:-:|:-:|:-:|:-:|
-|   | Original | Variation |   |   |   | Hero |   |   |   |   |
+|     0    |     1     | 2 | 3 | 4 |   5  | 6 | 7 | 8 | 9 |
+|:--------:|:---------:|:-:|:-:|:-:|:----:|:-:|:-:|:-:|:-:|
+| Original | Variation |   |   |   | Hero |   |   |   |   |
